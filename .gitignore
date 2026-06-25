@@ -1,0 +1,73 @@
+# ==============================================================================
+# PYTHON / FASTAPI
+# ==============================================================================
+# Caches de bytecode e compilação
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes Virtuais (Virtual Environments)
+.venv/
+venv/
+ENV/
+env/
+dist/
+build/
+*.egg-info/
+
+# Ferramentas de Linting e Testes
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==============================================================================
+# CONFIGURAÇÕES DE AMBIENTE / SEGURANÇA (CRÍTICO)
+# ==============================================================================
+# Nunca envie suas credenciais e chaves para o GitHub!
+.env
+*.env
+.env.local
+.env.*.local
+
+# ==============================================================================
+# DOCKER & BANCOS DE DADOS LOCAIS
+# ==============================================================================
+# Arquivos de dados locais do Docker/Bancos (se você mapear volumes para pastas locais)
+.docker/
+pgdata/
+mongodb_data/
+*.db
+*.sqlite3
+
+# ==============================================================================
+# SISTEMA OPERACIONAL & IDEs
+# ==============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm / JetBrains
+.idea/
+
+# ==============================================================================
+# LOGS E TEMPORÁRIOS
+# ==============================================================================
+*.log
+logs/
+*.tmp
+*.bak
